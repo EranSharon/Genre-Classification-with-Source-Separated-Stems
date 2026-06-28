@@ -1,0 +1,14 @@
+# Core deep learning
+torch
+torchaudio
+
+# Source separation (UMX-HQ) and BSS evaluation
+openunmix
+musdb
+museval
+huggingface_hub
+
+# Scientific stack
+numpy
+matplotlib
+scikit-learn

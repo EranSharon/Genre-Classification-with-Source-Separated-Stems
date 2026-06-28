@@ -1,0 +1,50 @@
+# ---- Excluded project files ----
+coursework_eran_sharon.zip
+marking-guidelines.pdf
+.claude/
+
+# ---- Generated data, caches, and outputs ----
+# (recreated by the notebook; see helpers/config.py)
+genres/
+separated_stems/
+cache/
+checkpoints/
+results/
+*.wav
+*.mp3
+*.npy
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---- Secrets / environment ----
+.env
+.env.*
+*.key
+*.pem
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
